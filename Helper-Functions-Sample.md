@@ -1,6 +1,6 @@
-Separate features and labels  
+## Separate features and labels  
 
-`    
+~~~    
      def separate_features_labels(data): 
 	"""
 	Using the RapidMiner attribute metadata, separates features and labels in the DataFrame passed as argument.
@@ -27,4 +27,4 @@ Separate features and labels
 	features = data.drop(labels.name, axis=1)
 
 	return features, labels
-`
+~~~
