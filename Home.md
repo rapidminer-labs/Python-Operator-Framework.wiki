@@ -1,6 +1,6 @@
 Welcome to the Python-Operator-Framework - wiki!
 
-This framework allows you to enrich RapidMiner's visual enivornment options by introducing prepackaged functionality based of python packages and libraries. There are two core aspects to this
+This framework allows you to enrich RapidMiner's visual environment by introducing prepackaged functionality based of python packages and libraries. There are two core aspects to this
 * Encapsulating Python functionality into reusable IOObjects, which can stored and shared in RapidMiner Repository.
 * Using packaged python functionality to perform variety of functions broadly in following categories
 
