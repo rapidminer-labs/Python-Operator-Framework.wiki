@@ -1,11 +1,11 @@
-[Home](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki)
+1. [Home](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki)
 
-[Machine Learning]
+2. [Machine Learning](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Machine-Learning)
 
-[Read Data Source]
+3. [Read Data](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Read-Data)
 
-[Write Data Source]
+4. [Write Data](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Write-Data)
 
-[Data Transformations]
+5. [Data Transformations](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Data-Transformations)
 
-[Parameters XML Structure]
+6. [Parameters XML Help](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Parameters-XML-Help)
