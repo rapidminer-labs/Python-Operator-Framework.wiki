@@ -1,7 +1,7 @@
 ## Separate features and labels  
 
 ~~~    
-     def separate_features_labels(data): 
+	def separate_features_labels(data): 
 	"""
 	Using the RapidMiner attribute metadata, separates features and labels in the DataFrame passed as argument.
 
@@ -27,4 +27,18 @@
 	features = data.drop(labels.name, axis=1)
 
 	return features, labels
+~~~
+
+
+### Process parameters
+
+~~~
+def process_params(params):
+
+	params_dict = dict(zip(params.key,params.value))
+	#replace string None with KeyWord None
+	for key,value in params_dict.items():
+		if value == 'None':
+			params_dict[key] = None
+	return params_dict
 ~~~
