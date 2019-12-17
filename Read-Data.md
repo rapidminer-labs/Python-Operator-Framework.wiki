@@ -32,7 +32,7 @@ The parameters that are set by the user are automatically provided in the first 
  ### Details of Parameters File : 
 	Review this section for details 
 	
-	[Parameters XML Help](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Parameters-XML-Help) 
+	  [Parameters XML Help](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Parameters-XML-Help)
 	
 	
 
