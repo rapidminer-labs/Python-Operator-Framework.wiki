@@ -1,6 +1,6 @@
 
 This part of the framework utilizes two Operators
-* ## Create Learner Object
+* ##  1) Create Learner Object
 
  This operators allows you to provide the required Python Scripts and definition of parameters you would like the end users to have access to. The following files are required. 
 
@@ -75,11 +75,9 @@ Review this section for details
 
 
 
-* ## Build Python Model
+* ##  2) Build Python Model
 
 ### Create Learner Object
-### Build Python Model
-
 This Operator allows the user to take a Python Learner Object and train a machine learning model on any ExampleSet(data). This operator takes the IOObject created by "Create Learner Object" and a training data set and delivers a Model object. The Model can then be applied on any new data using the standard RapidMiner "Apply Model " operator.
 
 The parameter panel of this operator shows parameters made available to control the training process of the operator. 

@@ -1,6 +1,6 @@
 
 This part of the framework utilizes two Operators
-* ## Create Data Transform Object
+* ##  1)Create Data Transform Object
 
  This operators allows you to provide the required Python Scripts and definition of parameters you would like the end users to have access to. The following files are required. 
 
@@ -36,7 +36,7 @@ Review this section for details
 
 
 
-### Transform Data
+* ##  2)Transform Data
 
 
 This Operator allows the user to take a Python Transform IOObject and apply it on  compatible ExampleSet(data). This operator takes the IOObject created by "Create Data Transform Object" and  data set(s) and delivers one or more dataset. 
