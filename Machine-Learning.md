@@ -68,14 +68,13 @@ clf = linear_model.SGDClassifier(loss=params_dict['loss'], penalty=params_dict['
 
 
 
+### Details of Parameters File : 
+Review this section for details 
 
- ### Details of Apply Script :
- ### Details of Parameters File : 
-	Review this section for details 
-	
-	6. [Parameters XML Help](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Parameters-XML-Help)
-	
-	
+  [Parameters XML Help](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Parameters-XML-Help)
+
+
+
 * ## Build Python Model
 
 ### Create Learner Object
