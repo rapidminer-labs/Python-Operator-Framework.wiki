@@ -24,12 +24,12 @@ def process_params(params):
 		if value == 'None':
 			params_dict[key] = None
 	return params_dict
-
-
 ~~~
+
+
 The parameters that are set by the user are automatically provided in the first variable of the rm_main function. It is recommended to convert it to dictionary for ease of use later as shown in code sample above. Please note the dictionary will be holding the values as string,so you will need to type cast it appropriately to ensure correctness (see sample below). The name of the key corresponds to the key used in the parameter XML.
 
- ### Details of Parameters File : 
+### Details of Parameters File : 
 	Review this section for details 
 	
 	  [Parameters XML Help](https://github.com/rapidminer-labs/Python-Operator-Framework-/wiki/Parameters-XML-Help)
