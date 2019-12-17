@@ -14,8 +14,9 @@ The output of this operator is an IOObject that can be saved and shared via Rapi
 ~~~
 def rm_main(params) 
 	params_dict = process_params(params)
-	#your python data transformation code goes here
+	#your python read datacode goes here
 	#	
+	return data
 	
 def process_params(params):
 	params_dict = dict(zip(params.key,params.value))

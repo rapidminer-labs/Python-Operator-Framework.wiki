@@ -12,10 +12,11 @@ This part of the framework utilizes two Operators
 The output of this operator is an IOObject that can be saved and shared via RapidMiner repository. It can be then used by any RapidMiner user with this extension framework to transform data sets
  ### Details of  Script : This python file must have one rm_main function with following signature. The first variable provides the values of parameters and the operator can take multiple datasets and return multiple datasets
 ~~~
-def rm_main(params,data,data2....) 
+def rm_main(params,data1,data2....) 
 	params_dict = process_params(params)
 	#your python data transformation code goes here
 	#	
+	return XForm_data1,XForm_data2...
 	
 def process_params(params):
 	params_dict = dict(zip(params.key,params.value))
