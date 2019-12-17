@@ -1,6 +1,6 @@
 
 This part of the framework utilizes two Operators
-* ## Create Read Data Object
+* ##  1. Create Read Data Object
 
  This operators allows you to provide the required Python Script and definition of parameters you would like the end users to have access to. The following files are required. 
 
@@ -36,7 +36,7 @@ Review this section for details
 
 
 
-### Write Data using Python Object
+* ##  2. Write Data using Python Object
 
 
 This Operator allows the user to take a Python Read Data IOObject and output the data using the script logic. This operator takes the IOObject created by "Create Read Data Object" .
