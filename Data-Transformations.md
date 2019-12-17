@@ -4,7 +4,7 @@ This part of the framework utilizes two Operators
 
  This operators allows you to provide the required Python Scripts and definition of parameters you would like the end users to have access to. The following files are required. 
 
- **script:** This script focuses on using Python Code to transform the data. 
+ **Script:** This script focuses on using Python Code to transform the data. 
 
  
  **Parameters File:** This XML file provides parameters that are exposed to the user to control the script during transformation of data. Parameters are automatically shown to user in the RapidMiner parameter Panel for "Transform Data" Operator.

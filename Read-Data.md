@@ -4,7 +4,7 @@ This part of the framework utilizes two Operators
 
  This operators allows you to provide the required Python Script and definition of parameters you would like the end users to have access to. The following files are required. 
 
- **script:** This script focuses on using Python Code to Read data from other systems.
+ **Script:** This script focuses on using Python Code to Read data from other systems.
 
  
  **Parameters File:** This XML file provides parameters that are exposed to the user to control read of data. Parameters that the user can control to influence the read functionality are automatically shown to user in the RapidMiner parameter Panel for "Read Data using Python Object" Operator.
